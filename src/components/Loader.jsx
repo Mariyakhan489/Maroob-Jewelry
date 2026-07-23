@@ -1,0 +1,9 @@
+function Loader() {
+  return (
+    <div className="loader-wrap" aria-label="Loading">
+      <div className="loader-ring" />
+    </div>
+  )
+}
+
+export default Loader
